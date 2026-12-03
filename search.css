@@ -1,0 +1,75 @@
+/* Styles complémentaires de la recherche : le style.css existant reste inchangé. */
+.student-search {
+  max-width: 680px;
+  margin: 0 auto 1.5rem;
+}
+
+.student-search label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-weight: 700;
+  color: var(--blue-dark);
+}
+
+.student-search__field {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 52px;
+  padding: 0 0.9rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06);
+}
+
+.student-search__field:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(26, 63, 181, 0.12);
+}
+
+.student-search__field > span {
+  color: var(--blue);
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+.student-search__field input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.8rem 0;
+  color: var(--text);
+  font: inherit;
+  background: transparent;
+  border: 0;
+  outline: 0;
+}
+
+.student-search__field button {
+  width: 30px;
+  height: 30px;
+  color: var(--muted);
+  font-size: 1.4rem;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.search-status {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.no-students {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  background: #fff;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+}
+
+[hidden] {
+  display: none !important;
+}

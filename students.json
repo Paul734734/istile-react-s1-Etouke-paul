@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "prenom": "Paul",
+    "nom": "Jovani",
+    "filiere": "Génie logiciel",
+    "initiales": "PJ"
+  },
+  {
+    "id": 2,
+    "prenom": "Étudiant",
+    "nom": "2",
+    "filiere": "Réseaux et télécoms",
+    "initiales": "E2"
+  },
+  {
+    "id": 3,
+    "prenom": "Étudiant",
+    "nom": "3",
+    "filiere": "Cybersécurité",
+    "initiales": "E3"
+  },
+  {
+    "id": 4,
+    "prenom": "Étudiant",
+    "nom": "4",
+    "filiere": "Data analytics",
+    "initiales": "E4"
+  },
+  {
+    "id": 5,
+    "prenom": "Étudiant",
+    "nom": "5",
+    "filiere": "Design numérique",
+    "initiales": "E5"
+  },
+  {
+    "id": 6,
+    "prenom": "Étudiant",
+    "nom": "6",
+    "filiere": "Entrepreneuriat",
+    "initiales": "E6"
+  }
+]
