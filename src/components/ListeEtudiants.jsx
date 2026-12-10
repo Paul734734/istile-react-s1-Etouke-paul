@@ -1,3 +1,5 @@
+import "./ListeEtudiants.css";
+
 export default function ListeEtudiants({
   students, total, search, onSearch, loading, error
 }) {
