@@ -1,3 +1,5 @@
+import "./APropos.css";
+
 export default function APropos() {
   return (
     <section className="about-section" id="apropos">
