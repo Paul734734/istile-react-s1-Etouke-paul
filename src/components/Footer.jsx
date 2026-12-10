@@ -10,6 +10,7 @@ export default function Footer() {
           <span>EXPLORER</span>
           <a href="#accueil">Accueil</a>
           <a href="#etudiants">Nos étudiants</a>
+          <a href="#apropos">À propos</a>
         </div>
         <div className="footer-links">
           <span>ISTILE CAMPUS</span>

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import Header from "./components/Header.jsx";
-import Hero from "./components/Hero.jsx";
-import StudentSection from "./components/StudentSection.jsx";
+import Welcome from "./components/Welcome.jsx";
+import ListeEtudiants from "./components/ListeEtudiants.jsx";
+import APropos from "./components/APropos.jsx";
 import Footer from "./components/Footer.jsx";
 
 function normalizeText(value) {
@@ -23,10 +24,8 @@ export default function App() {
       try {
         const response = await fetch("/students.json");
         if (!response.ok) throw new Error("Chargement impossible");
-
         const data = await response.json();
         if (!Array.isArray(data)) throw new Error("Format de données invalide");
-
         setStudents(data);
       } catch {
         setError("La liste des étudiants est momentanément indisponible.");
@@ -34,18 +33,15 @@ export default function App() {
         setLoading(false);
       }
     }
-
     loadStudents();
   }, []);
 
   const filteredStudents = useMemo(() => {
     const query = normalizeText(search);
     if (!query) return students;
-
     return students.filter((student) => {
       const fullName = normalizeText(`${student.prenom} ${student.nom}`);
-      const field = normalizeText(student.filiere);
-      return fullName.includes(query) || field.includes(query);
+      return fullName.includes(query) || normalizeText(student.filiere).includes(query);
     });
   }, [students, search]);
 
@@ -53,8 +49,8 @@ export default function App() {
     <>
       <Header />
       <main>
-        <Hero />
-        <StudentSection
+        <Welcome />
+        <ListeEtudiants
           students={filteredStudents}
           total={students.length}
           search={search}
@@ -62,6 +58,7 @@ export default function App() {
           loading={loading}
           error={error}
         />
+        <APropos />
       </main>
       <Footer />
     </>
